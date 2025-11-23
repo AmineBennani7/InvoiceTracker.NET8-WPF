@@ -1,0 +1,15 @@
+﻿<!-- 
+App.xaml
+Archivo principal de la aplicación WPF.
+- Define la configuración global de la app "Invoice Tracker".
+- Indica que la primera ventana que se abre al iniciar es MainWindow.xaml.
+- Aquí también se podrían definir recursos globales (estilos, temas, etc.).
+ 
+-->
+
+<Application x:Class="InvoiceTracker.App"
+             xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+             xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+             StartupUri="MainWindow.xaml">
+    <Application.Resources/>
+</Application>
